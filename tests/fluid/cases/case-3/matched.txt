@@ -1,4 +1,3 @@
-transform
 fluid-text
 fluid-text-min-12
 fluid-text-max-24
@@ -68,6 +67,7 @@ fluid-ring-min-1
 fluid-ring-max-4
 fluid-ring-offset-min-2
 fluid-ring-offset-max-8
+transform
 fluid-translate-min-10
 fluid-translate-max-50
 fluid-translate-x-min-10
@@ -108,10 +108,6 @@ fluid-text-max-container-2000
 [rounded-xl=""]
 [rounded-2xl=""]
 [ring=""]
-[gap-sm=""]
-[gap-lg=""]
-[mt-lg=""]
-[shadow-lg=""]
 [m-xs=""]
 [m-sm=""]
 [m-lg=""]
@@ -121,8 +117,12 @@ fluid-text-max-container-2000
 [p-lg=""]
 [p-xl=""]
 [gap-xs=""]
+[gap-sm=""]
+[gap-lg=""]
 [gap-xl=""]
 [text-xl=""]
+[mt-lg=""]
+[shadow-lg=""]
 fluid-text-12/16
 fluid-text-14/18
 fluid-text-16/20
@@ -131,6 +131,9 @@ fluid-text-18/24
 fluid-mt-10/20
 fluid-p-8/16
 fluid-rounded-4/8
+[fluid~="$spacing-5/15"]
+container
+[container=""]
 fluid-text-2xs
 fluid-text-xs
 fluid-text-sm
@@ -163,7 +166,6 @@ fluid-gap-lg
 fluid-gap-xl
 fluid-mt-lg
 fluid-shadow-lg
-[fluid~="$spacing-5/15"]
 [fluid-text-2xs=""]
 [fluid-text-xs=""]
 [fluid-text-sm=""]
@@ -182,5 +184,3 @@ fluid-shadow-lg
 [text~="fluid-2xl"]
 [text~="fluid-3xl"]
 [text~="fluid-4xl"]
-container
-[container=""]

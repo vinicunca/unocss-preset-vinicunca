@@ -1,5 +1,3 @@
-outline
-filter
 fluid-scroll-p-min-10
 fluid-scroll-p-max-20
 fluid-scroll-px-min-10
@@ -42,6 +40,7 @@ fluid-border-l-min-1
 fluid-border-l-max-4
 fluid-border-r-min-1
 fluid-border-r-max-4
+outline
 fluid-outline-min-1
 fluid-outline-max-4
 fluid-outline-offset-min-2
@@ -52,6 +51,7 @@ fluid-inset-x-min-0
 fluid-inset-x-max-100
 fluid-inset-y-min-0
 fluid-inset-y-max-100
+filter
 fluid-blur-min-2
 fluid-blur-max-8
 fluid-backdrop-blur-min-2
@@ -62,8 +62,8 @@ fluid-indent-min-4
 fluid-indent-max-12
 fluid-column-gap-min-4
 fluid-column-gap-max-12
-[scroll-p-sm=""]
 [scroll-p-xs=""]
+[scroll-p-sm=""]
 [scroll-p-lg=""]
 [scroll-p-xl=""]
 fluid-scroll-p-10/20

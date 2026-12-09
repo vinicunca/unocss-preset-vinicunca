@@ -1,4 +1,5 @@
 font-bold
+bg-green
 size-5
 fluid-mt
 fluid-mt-min-0
@@ -6,15 +7,14 @@ fluid-mt-min-container-0
 fluid-mt-max-128
 fluid-mt-max-container-1000
 fluid-size
+bg-pink
 fluid-size-min-128
 fluid-size-max-200
+bg-orange
 size-32
 fluid-$myvar
 fluid-$myvar-min-0
 fluid-$myvar-max-100
-bg-green
-bg-pink
-bg-orange
 mt-$fluid-myvar
 fluid-text-18/22
 fluid-text-4xl

@@ -1,5 +1,5 @@
-[flex~="~"]
-[text~="blue"]
 [text~="xl"]
+[text~="blue"]
+[flex~="~"]
 fluid-gap-x-md
 [text~="fluid-lg"]
