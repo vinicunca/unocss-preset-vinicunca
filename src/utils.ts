@@ -72,10 +72,14 @@ export function resolveAnimation(extendAnimation: Record<string, string>) {
           }
 
           if (animation[key]) {
-            animation[key]![key_] = values[i] === '+' ? '' : values[i];
+            animation[key]![key_] = values[i] === '+'
+              ? ''
+              : values[i];
           } else {
             animation[key] = {
-              [key_]: values[i] === '+' ? '' : values[i],
+              [key_]: values[i] === '+'
+                ? ''
+                : values[i],
             };
           }
         }

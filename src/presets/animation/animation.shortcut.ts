@@ -7,7 +7,9 @@ import { CSS_VARIABLE_PREFIX, ENTER_ANIMATION_NAME, EXIT_ANIMATION_NAME } from '
 export function animationShortcuts(options: AnimationOptions): Array<DynamicShortcut<Theme>> {
   function getSharedAnimationProperties(): CSSObject {
     return {
-      'animation-duration': options.duration ? `${options.duration}${options.unit}` : '150ms',
+      'animation-duration': options.duration
+        ? `${options.duration}${options.unit}`
+        : '150ms',
       ...options.delay && { 'animation-delay': `${options.delay}${options.unit}` },
       ...options.direction && { 'animation-direction': options.direction },
       ...options.fillMode && { 'animation-fill-mode': options.fillMode },

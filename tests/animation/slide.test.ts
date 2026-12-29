@@ -381,7 +381,10 @@ describe.concurrent('slide animation', async () => {
       ];
 
       const results = await Promise.all(
-        pairs.map(([short, full]) => Promise.all([getUno(short), getUno(full)])),
+        pairs.map(([short, full]) => Promise.all([
+          getUno(short),
+          getUno(full),
+        ])),
       );
 
       results.forEach(([{ css: shortCss }, { css: fullCss }], index) => {

@@ -3,7 +3,9 @@ import { describe, expect, it } from 'vitest';
 import { generateUno } from './utils';
 
 function layersFromCss(css: string) {
-  return [...css.matchAll(/\/\* layer: (\S+) \*\//g)].map((match) => match[1]);
+  return [
+    ...css.matchAll(/\/\* layer: (\S+) \*\//g),
+  ].map((match) => match[1]);
 }
 
 function sortedConfigLayers(layers: Record<string, number>) {

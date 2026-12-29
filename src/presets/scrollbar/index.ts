@@ -96,7 +96,9 @@ export function presetScrollbar(option?: UnoPresetScrollbarOption): Preset {
 
   function resolveVar(name: string) {
     const prefix = config.varPrefix;
-    const prefixStr = prefix ? `${prefix}-` : '';
+    const prefixStr = prefix
+      ? `${prefix}-`
+      : '';
     return `--${prefixStr}scrollbar-${name}`;
   }
 
@@ -218,7 +220,9 @@ export function presetScrollbar(option?: UnoPresetScrollbarOption): Preset {
       [
         numberVarRegex,
         ([_, type, value, unit]) => {
-          const val = unit ? value + unit : config.numberToUnit(Number.parseInt(value));
+          const val = unit
+            ? value + unit
+            : config.numberToUnit(Number.parseInt(value));
           const vars = customRules[type as keyof typeof customRules]
             .map((v) => resolveVar(v));
           return vars.reduce((acc: any, v) => {

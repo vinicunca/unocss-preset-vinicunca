@@ -69,16 +69,31 @@ const animation = [
   },
   {
     case: 'wiggle 1s ease-in-out infinite',
-    result: ['wiggle', '1s', 'ease-in-out', 'infinite'],
+    result: [
+      'wiggle',
+      '1s',
+      'ease-in-out',
+      'infinite',
+    ],
   },
   // timing function
   {
     case: 'test-line 1s linear(0, 0.25 25% 75%, 1) infinite',
-    result: ['test-line', '1s', 'linear(0, 0.25 25% 75%, 1)', 'infinite'],
+    result: [
+      'test-line',
+      '1s',
+      'linear(0, 0.25 25% 75%, 1)',
+      'infinite',
+    ],
   },
   {
     case: 'test-ease 1s cubic-bezier(0.1, 0.7, 1, 0.1) infinite',
-    result: ['test-ease', '1s', 'cubic-bezier(0.1, 0.7, 1, 0.1)', 'infinite'],
+    result: [
+      'test-ease',
+      '1s',
+      'cubic-bezier(0.1, 0.7, 1, 0.1)',
+      'infinite',
+    ],
   },
 ];
 

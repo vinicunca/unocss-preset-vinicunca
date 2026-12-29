@@ -52,11 +52,11 @@ export async function transformAlias(
     uno,
     options = {},
   }:
-  {
-    code: MagicString;
-    uno: UnoGenerator;
-    options?: TransformerAliasOptions;
-  },
+    {
+      code: MagicString;
+      uno: UnoGenerator;
+      options?: TransformerAliasOptions;
+    },
 ) {
   let {
     prefix = '*',
@@ -70,7 +70,9 @@ export async function transformAlias(
   const extraRE = new RegExp(`(${escapeRegExp(prefix)}|${escapeRegExp(keep.prefix)})([\\w-:]+)`, 'g');
   const map = new Map<string, ShortcutValue | false>();
 
-  for (const item of [...code.original.matchAll(extraRE)]) {
+  for (const item of [
+    ...code.original.matchAll(extraRE),
+  ]) {
     let result = map.get(item[0]);
     if (result === false) {
       continue;
@@ -90,7 +92,9 @@ export async function transformAlias(
     if (item[1] === keep.prefix) {
       result = `${item[2]} ${result}`;
       if (keep.block) {
-        uno.config.blocklist = [...new Set([...uno.config.blocklist, item[2]])];
+        uno.config.blocklist = [
+          ...new Set([...uno.config.blocklist, item[2]]),
+        ];
       }
     }
 
@@ -100,11 +104,11 @@ export async function transformAlias(
 
 export async function expandShortcut(
   { input, uno, depth = 5 }:
-  {
-    input: string;
-    uno: UnoGenerator;
-    depth?: number;
-  },
+    {
+      input: string;
+      uno: UnoGenerator;
+      depth?: number;
+    },
 ): Promise<[Array<ShortcutValue>] | undefined> {
   if (depth <= 0) {
     return;
@@ -141,8 +145,7 @@ export async function expandShortcut(
         .map(async (res) => (
           isString(res)
             ? (await expandShortcut({ input: res, uno, depth: depth - 1 }))?.[0]
-            : undefined) || [res],
-        ),
+            : undefined) || [res]),
     )).flat(1).filter(Boolean),
   ];
 }

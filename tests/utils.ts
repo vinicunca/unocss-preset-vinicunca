@@ -18,11 +18,11 @@ export async function generateUno(
 
 export async function getCssFromUno(
   { options = {}, code, theme = {} }:
-  {
-    options?: PresetVinicuncaOptions;
-    code: string | Array<string>;
-    theme?: VinicuncaTheme;
-  },
+    {
+      options?: PresetVinicuncaOptions;
+      code: string | Array<string>;
+      theme?: VinicuncaTheme;
+    },
 ) {
   const uno = await generateUno(options, theme);
 
@@ -31,7 +31,7 @@ export async function getCssFromUno(
 
 export async function getCssFromUnoWithoutPreflights(
   { options = {}, code }:
-  { options?: PresetVinicuncaOptions; code: string | Array<string> },
+    { options?: PresetVinicuncaOptions; code: string | Array<string> },
 ) {
   return getCssFromUno({
     options: {

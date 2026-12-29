@@ -23,7 +23,10 @@ export function postprocessWithUnColor(unColor: string): Postprocessor {
               RE_RGB,
               `rgb(var(${unColor}) / $2)`,
             );
-            util.entries.unshift([unColor, match[1].trim()]);
+            util.entries.unshift([
+              unColor,
+              match[1].trim(),
+            ]);
           }
         }
       }

@@ -76,7 +76,9 @@ export class FluidPreset {
         rules.push([
           regex,
           handler,
-          autocomplete ? { autocomplete } : undefined,
+          autocomplete
+            ? { autocomplete }
+            : undefined,
         ]);
       }
 
@@ -106,7 +108,10 @@ export class FluidPreset {
           const css: Record<string, string> = {};
 
           const varProperty = this.getCSSVarName('', utilityName);
-          const fluidCSS = this.getFluidCSS({ utility: utilityName, properties: [varProperty] });
+          const fluidCSS = this.getFluidCSS({
+            utility: utilityName,
+            properties: [varProperty],
+          });
           Object.assign(css, fluidCSS);
 
           // Apply the variable to matching utility properties to enable direct usage like `fluid-$px-24/32`
@@ -171,7 +176,9 @@ export class FluidPreset {
   getCSSVarName(variable?: string, utility?: string): string {
     const cacheKey = `${utility || ''}-${variable || ''}`;
     if (!this.cssVarNamesCache.has(cacheKey)) {
-      const name = `--${this.prefix}${utility?.replace('$', '')}${variable ? `-${toKebabCase(variable)}` : ''}`;
+      const name = `--${this.prefix}${utility?.replace('$', '')}${variable
+        ? `-${toKebabCase(variable)}`
+        : ''}`;
       this.cssVarNamesCache.set(cacheKey, name);
     }
     return this.cssVarNamesCache.get(cacheKey)!;
@@ -269,7 +276,9 @@ export class FluidPreset {
     const shortcuts: Preset['shortcuts'] = [];
 
     const getPrefixAttribute = (utility: string): string =>
-      `${utility}-${this.prefix.endsWith('-') ? this.prefix.slice(0, -1) : this.prefix}`;
+      `${utility}-${this.prefix.endsWith('-')
+        ? this.prefix.slice(0, -1)
+        : this.prefix}`;
 
     // Add basic utility shortcuts
     for (const utility of utilities) {
@@ -308,7 +317,9 @@ export class FluidPreset {
         shortcuts.push([
           `${getPrefixAttribute('text')}-${name}`,
           `${this.prefix}text-${min}/${max}`,
-          { autocomplete: [`${getPrefixAttribute('text')}-${name}`, 'f-lg'] },
+          {
+            autocomplete: [`${getPrefixAttribute('text')}-${name}`, 'f-lg'],
+          },
         ]);
       }
     }

@@ -107,7 +107,11 @@ describe('cases', () => {
 
 describe('fluid units and options', () => {
   function getCss(code: string, fluid: Record<string, unknown> = {}) {
-    return createGenerator({ presets: [presetVinicunca({ fluid })] })
+    return createGenerator({
+      presets: [
+        presetVinicunca({ fluid }),
+      ],
+    })
       .then((generator) => generator.generate(code, { preflights: false }))
       .then(({ css }) => css);
   }

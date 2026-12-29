@@ -9,8 +9,14 @@ describe('transformer alias', async () => {
   const uno = await createGenerator({
     shortcuts: [
       ['btn', 'text-(white xl) font-bold py-2 px-4 rounded cursor-pointer'],
-      [/^btn-(.+)$/, ([,d]) => `bg-${d}-500 hover:bg-${d}-700 btn`],
-      [/^tapped:(.*)$/, ([, c]) => `hover:${c} active:${c}`],
+      [
+        /^btn-(.+)$/,
+        ([, d]) => `bg-${d}-500 hover:bg-${d}-700 btn`,
+      ],
+      [
+        /^tapped:(.*)$/,
+        ([, c]) => `hover:${c} active:${c}`,
+      ],
     ],
   });
 

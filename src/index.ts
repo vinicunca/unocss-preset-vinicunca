@@ -46,7 +46,9 @@ export const presetVinicunca = definePreset<PresetVinicuncaOptions, VinicuncaThe
       },
 
       postprocess: [
-        unColor ? postprocessWithUnColor(unColor as string) : undefined,
+        unColor
+          ? postprocessWithUnColor(unColor as string)
+          : undefined,
       ].filter(Boolean) as Array<Postprocessor>,
 
       presets: meta.presets,

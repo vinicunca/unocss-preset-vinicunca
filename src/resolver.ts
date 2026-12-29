@@ -96,7 +96,9 @@ async function resolveTransformers(options: Required<PresetVinicuncaOptions>) {
       const trans = await transformer as any;
       transformers.push(
         trans(
-          isBoolean(option) ? {} : option,
+          isBoolean(option)
+            ? {}
+            : option,
         ),
       );
     }
